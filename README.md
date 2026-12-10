@@ -1,1 +1,1 @@
-# lab-git-practice
+Testing the rebase workflow.
